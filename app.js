@@ -219,12 +219,12 @@ if (customAmount) {
 
 function buildGooglePayUrl() {
   const donation = FESTIVAL.donation || {};
-  const upiId = String(donation.upiId || "").trim();
+  const upiId = String(donation.upiId || "9082504631@fam").trim();
   const payee = String(donation.payeeName || "Mira-Bhayander Cha Vighneshwar").trim();
   const note = String(donation.note || "Ganpati Utsav Donation").trim();
   const amount = Number(selectedAmount);
-  if (!upiId || upiId === "YOUR-UPI-ID@upi") {
-    alert(document.documentElement.lang === "mr" ? "कृपया config/festival.js मध्ये तुमचा UPI ID जोडा." : "Please add the real UPI ID in config/festival.js first.");
+  if (!upiId || upiId === "9082504631@fam") {
+    alert(document.documentElement.lang === "mr" ? "कृपया config/festival.js मध्ये तुमचा UPI ID जोडा." : "");
     return null;
   }
   const params = new URLSearchParams({ pa: upiId, pn: payee, tn: note, cu: donation.currency || "INR" });
