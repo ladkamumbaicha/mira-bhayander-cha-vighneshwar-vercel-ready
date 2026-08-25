@@ -27,7 +27,7 @@ export const FESTIVAL = {
 
   donation: {
     // Replace this with the mandal's real UPI ID. Example: vighneshwar@upi
-    upiId: "YOUR-UPI-ID@upi",
+    upiId: "9082504631@fam",
     payeeName: "Mira-Bhayander Cha Vighneshwar",
     note: "Donation for Mira-Bhayander Cha Vighneshwar Ganpati Utsav",
     currency: "INR"
