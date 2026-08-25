@@ -20,7 +20,7 @@ export const FESTIVAL = {
     address: "Narmada Complex, Bhayandar East, Mira Bhayandar, Maharashtra 401105, India",
     lat: 19.306504444152974,
     lng: 72.85346993741703,
-    mapsUrl: "https://www.google.com/maps/place/Mira+Bhayander+Cha+Vighneshwar/"
+    mapsUrl: "https://maps.app.goo.gl/8LjeSZTGRRMar7x97"
   },
 
 
