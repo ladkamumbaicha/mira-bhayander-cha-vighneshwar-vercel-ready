@@ -139,7 +139,7 @@ html[data-theme="dark"] .mobile-nav{background:rgba(15,13,12,.84);border-color:r
   .theme-switch{padding:7px 9px}
   .theme-switch #themeLabel{display:none}
   .theme-icon{width:22px;height:22px}
-  .hero-visual .glass-photo-frame{width:min(330px,88vw);height:390px}
+  .hero-visual .glass-photo-frame:not(.logo-float){width:min(330px,88vw);height:390px}
 }
 
 html[data-theme="dark"] body{background:radial-gradient(circle at 15% 5%,rgba(197,150,60,.08),transparent 26%),radial-gradient(circle at 88% 18%,rgba(164,0,0,.10),transparent 30%),#100e0d}
@@ -480,6 +480,7 @@ html:lang(en) .hero h1{
 
   .logo-float{
     width:min(430px,82vw);
+    height:min(430px,82vw);
   }
 
   .logo-float + .event-mini{
@@ -520,6 +521,7 @@ html:lang(en) .hero h1{
 
   .logo-float{
     width:min(330px,78vw);
+    height:min(330px,78vw);
     padding:9px;
   }
 
