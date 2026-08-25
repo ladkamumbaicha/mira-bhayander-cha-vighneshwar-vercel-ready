@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f3eb">
+  <meta name="color-scheme" content="light dark">
+  <title>मिरा-भाईंदरचा विघ्नेश्वर | Ganpati Utsav</title>
+  <meta name="description" content="Mira-Bhayander Cha Vighneshwar — official Ganpati Utsav information, Aagman, Visarjan, gallery and location.">
+  <meta name="keywords" content="Mira Bhayander Cha Vighneshwar, Mira Road Ganpati, Bhayandar Ganpati, Ganpati Utsav, Aagman, Visarjan">
+  <meta name="author" content="Mira-Bhayander Cha Vighneshwar">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://mirabhayanderchavighneshwar.cc.cd/">
+  <meta property="og:title" content="मिरा-भाईंदरचा विघ्नेश्वर">
+  <meta property="og:description" content="Aagman, Visarjan, Darshan, Gallery and Location.">
+  <meta property="og:url" content="https://mirabhayanderchavighneshwar.cc.cd/">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Serif+Devanagari:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="announcement">
+    <span data-i18n="announcementPrayer">॥ श्री गणेशाय नमः ॥</span>
+    <span class="announcement-dot">•</span>
+    <span data-i18n="announcementMotto">गणपती बाप्पा मोरया</span>
+    <span class="announcement-dot">•</span>
+    <span id="announcementYear">2026</span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Mira-Bhayander Cha Vighneshwar home">
+      <span class="brand-logo-wrap"><img class="brand-logo" src="./assets/mandal-logo.jpg" alt="Mira-Bhayander Cha Vighneshwar logo"></span>
+      <span class="brand-copy">
+        <strong data-i18n="brandTitle">मिरा-भाईंदरचा विघ्नेश्वर</strong>
+        <small data-i18n="brandSub">OFFICIAL GANPATI UTSAV</small>
+      </span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#utsav" data-i18n="navUtsav">Utsav</a>
+      <a href="#gallery" data-i18n="navGallery">Gallery</a>
+      <a href="#location" data-i18n="navLocation">Location</a>
+      <a href="#connect" data-i18n="navConnect">Connect</a>
+    </nav>
+    <div class="header-tools">
+      <div class="glass-switch language-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="switch-option active" data-lang="mr">मराठी</button>
+        <button type="button" class="switch-option" data-lang="en">EN</button>
+      </div>
+      <button class="glass-switch theme-switch" id="themeToggle" type="button" aria-label="Toggle dark mode">
+        <span class="theme-icon" id="themeIcon">☼</span>
+        <span id="themeLabel">Light</span>
+      </button>
+    </div>
+    <a class="header-social" href="https://www.instagram.com/mira_bhayander_cha_vighneshwar/" target="_blank" rel="noopener"><span data-i18n="instagram">Instagram</span> ↗</a>
+  </header>
+
+  <main id="home">
+    <section class="hero section-pad">
+      <div class="hero-glow glow-one"></div>
+      <div class="hero-glow glow-two"></div>
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow"><span></span> <span data-i18n="heroEyebrow">MIRA-BHAYANDER • GANPATI UTSAV</span></div>
+          <h1><span data-i18n="heroTitle1">मिरा-भाईंदरचा</span><br><em data-i18n="heroTitle2">विघ्नेश्वर</em></h1>
+          <p class="hero-marathi" data-i18n="heroMotto">बाप्पा आला… आनंद घेऊन आला! 🙏</p>
+          <p class="hero-text" data-i18n="heroText">A refined digital home for the celebration — discover the Aagman, Visarjan, memories, location and official updates of Bappa.</p>
+          <div class="hero-actions">
+            <a class="button button-red" href="#utsav"><span data-i18n="explore">Explore Utsav</span> <span>↓</span></a>
+            <a class="button button-glass" href="#location"><span data-i18n="findBappa">Find Bappa</span> <span>↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <div><small data-i18n="yearLabel">YEAR</small><strong id="heroYear">2026</strong></div>
+            <i></i>
+            <div><small data-i18n="spiritLabel">SPIRIT</small><strong data-i18n="spiritValue">भक्ती • एकता</strong></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="glass-photo-frame logo-float">
+            <div class="photo-backdrop"></div>
+            <img id="heroImage" src="./assets/mandal-logo.jpg" alt="Mira-Bhayander Cha Vighneshwar logo">
+          </div>
+          <div class="floating-card event-mini">
+            <small data-i18n="nextMilestone">NEXT MILESTONE</small>
+            <strong id="heroEventTitle">बाप्पाचे आगमन</strong>
+            <span id="heroEventDate">29 August 2026</span>
+          </div>
+          <div class="floating-card blessing">ॐ</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio-marquee" aria-label="Festival highlights">
+      <div class="marquee-track">
+        <span data-i18n="marquee1">DEVOTION</span><b>✦</b>
+        <span data-i18n="marquee2">AAGMAN</span><b>✦</b>
+        <span data-i18n="marquee3">VISARJAN</span><b>✦</b>
+        <span data-i18n="marquee4">MEMORIES</span><b>✦</b>
+        <span data-i18n="marquee5">COMMUNITY</span><b>✦</b>
+        <span data-i18n="marquee1">DEVOTION</span><b>✦</b>
+        <span data-i18n="marquee2">AAGMAN</span><b>✦</b>
+        <span data-i18n="marquee3">VISARJAN</span><b>✦</b>
+        <span data-i18n="marquee4">MEMORIES</span><b>✦</b>
+        <span data-i18n="marquee5">COMMUNITY</span><b>✦</b>
+      </div>
+    </section>
+
+    <section class="intro section-pad" id="utsav">
+      <div class="section-kicker">01 / <span data-i18n="utsavSection">THE UTSAV</span></div>
+      <div class="intro-head">
+        <div>
+          <h2><span data-i18n="introTitle1">एक श्रद्धा.</span><br><em data-i18n="introTitle2">एक उत्सव.</em></h2>
+        </div>
+        <div>
+          <p class="lead" data-i18n="introLead">विघ्नहर्त्याच्या चरणी भक्ती, उत्सवात एकता आणि प्रत्येक वर्षी नव्या आठवणी.</p>
+          <p class="muted" data-i18n="introText">Everything important is presented in one calm, easy-to-use space — with the yearly details controlled from one simple configuration file.</p>
+        </div>
+      </div>
+
+      <div class="event-grid">
+        <article class="event-card featured" data-event="aagman">
+          <div class="event-top"><span class="event-index">01</span><span class="event-type" data-i18n="aagmanLabel">AAGMAN / आगमन</span></div>
+          <div class="event-date" id="aagmanDate">29 August 2026</div>
+          <h3 id="aagmanTitle">बाप्पाचे आगमन</h3>
+          <p id="aagmanTime">10:00 AM</p>
+          <button class="calendar-btn" data-cal="aagman">＋ <span data-i18n="calendar">Add to Calendar</span></button>
+        </article>
+        <article class="event-card" data-event="visarjan">
+          <div class="event-top"><span class="event-index">02</span><span class="event-type" data-i18n="visarjanLabel">VISARJAN / विसर्जन</span></div>
+          <div class="event-date" id="visarjanDate">7 September 2026</div>
+          <h3 id="visarjanTitle">बाप्पाचे विसर्जन</h3>
+          <p id="visarjanTime">6:00 PM</p>
+          <button class="calendar-btn" data-cal="visarjan">＋ <span data-i18n="calendar">Add to Calendar</span></button>
+        </article>
+      </div>
+
+      <div class="values">
+        <div class="value-card"><span>✦</span><small>DEVOTION</small><h3>भक्ती</h3><p>Tradition, devotion and Bappa's blessings at the heart of every moment.</p></div>
+        <div class="value-card"><span>◌</span><small>CELEBRATION</small><h3>उत्सव</h3><p>A beautiful place to follow the year's important festival moments.</p></div>
+        <div class="value-card"><span>✧</span><small>COMMUNITY</small><h3>एकता</h3><p>Bringing devotees together through memories, information and connection.</p></div>
+      </div>
+    </section>
+
+    <section class="gallery-section section-pad" id="gallery">
+      <div class="section-kicker">02 / <span data-i18n="memoriesSection">MEMORIES</span></div>
+      <div class="section-title-row">
+        <h2><span data-i18n="memoryTitle1">क्षण</span><br><em data-i18n="memoryTitle2">अविस्मरणीय.</em></h2>
+        <p class="muted" data-i18n="memoryText">A visual archive of Bappa. Add future-year photos through config/festival.js.</p>
+      </div>
+      <div id="galleryGrid" class="gallery-grid"></div>
+    </section>
+
+    <section class="location-section section-pad" id="location">
+      <div class="section-kicker">03 / <span data-i18n="visitSection">VISIT BAPPA</span></div>
+      <div class="section-title-row">
+        <h2><span data-i18n="visitTitle1">भेटूया</span><br><em data-i18n="visitTitle2">बाप्पाला.</em></h2>
+        <div><p class="muted" data-i18n="mapText">Free interactive mapping powered by Leaflet and OpenStreetMap. Change the coordinates in the yearly configuration whenever the venue changes.</p><a id="mapsLinkTop" class="text-link" href="#" target="_blank" rel="noopener"><span data-i18n="openMaps">Open in Google Maps</span> ↗</a></div>
+      </div>
+      <div class="map-shell">
+        <div id="freeMap"></div>
+        <div class="map-card">
+          <span class="map-pin">ॐ</span>
+          <div><small data-i18n="mapLabel">VIGHNESHWAR</small><strong id="mapName">Mira-Bhayander Cha Vighneshwar</strong><p id="mapAddress">Loading…</p></div>
+          <a id="mapsLink" href="#" target="_blank" rel="noopener" aria-label="Open location">↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="connect section-pad" id="connect">
+      <div class="connect-card">
+        <div class="connect-orb">ॐ</div>
+        <div>
+          <div class="section-kicker">04 / <span data-i18n="profileSection">OFFICIAL PROFILE</span></div>
+          <h2><span data-i18n="stay">Stay</span> <em data-i18n="connected">Connected.</em></h2>
+          <p data-i18n="profileText">Follow the official Instagram profile for fresh photos, Aagman updates and festival moments.</p>
+        </div>
+        <a class="button button-red" href="https://www.instagram.com/mira_bhayander_cha_vighneshwar/" target="_blank" rel="noopener">@mira_bhayander_cha_vighneshwar ↗</a>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div class="cta-glow"></div>
+      <div class="section-kicker" data-i18n="ctaKicker">GANPATI BAPPA MORAYA</div>
+      <h2><span data-i18n="ctaTitle1">बाप्पाच्या आगमनाची</span><br><em data-i18n="ctaTitle2">वाट पाहूया.</em></h2>
+      <a class="button button-light" href="#utsav" data-i18n="viewSchedule">View Festival Schedule ↓</a>
+    </section>
+  </main>
+
+  <footer>
+    <div><span class="footer-mark">श्री</span><strong>मिरा-भाईंदरचा विघ्नेश्वर</strong></div>
+    <span>© <span id="footerYear">2026</span> • Ganpati Utsav</span>
+    <a class="made-by" href="https://dakshfortfolio.vercel.app/" target="_blank" rel="noopener">Made by Daksh ↗</a>
+  </footer>
+
+  <div class="mobile-nav" aria-label="Mobile navigation">
+    <a href="#home"><span>⌂</span><b data-i18n="navHome">Home</b></a>
+    <a href="#utsav"><span>◷</span><b data-i18n="navUtsav">Utsav</b></a>
+    <a href="#gallery"><span>▧</span><b data-i18n="navGallery">Gallery</b></a>
+    <a href="#location"><span>⌖</span><b data-i18n="navMap">Map</b></a>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
