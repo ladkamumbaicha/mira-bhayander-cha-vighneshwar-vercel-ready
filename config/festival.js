@@ -4,13 +4,13 @@ export const FESTIVAL = {
   aagman: {
     title: "बाप्पाचे आगमन",
     date: "2026-08-29",
-    time: "10:00",
+    time: "05:00",
     description: "Mira-Bhayander Cha Vighneshwar Aagman"
   },
 
   visarjan: {
     title: "बाप्पाचे विसर्जन",
-    date: "2026-09-07",
+    date: "2026-09-25",
     time: "18:00",
     description: "Mira-Bhayander Cha Vighneshwar Visarjan"
   },

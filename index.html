@@ -63,7 +63,7 @@
       <div class="hero-glow glow-two"></div>
       <div class="hero-grid">
         <div class="hero-content">
-          <div class="eyebrow"><span></span> <span data-i18n="heroEyebrow">MIRA-BHAYANDER • GANPATI UTSAV</span></div>
+          
           <h1><span data-i18n="heroTitle1">मिरा-भाईंदरचा</span><br><em data-i18n="heroTitle2">विघ्नेश्वर</em></h1>
           <p class="hero-marathi" data-i18n="heroMotto">बाप्पा आला… आनंद घेऊन आला! 🙏</p>
           <p class="hero-text" data-i18n="heroText">A refined digital home for the celebration — discover the Aagman, Visarjan, memories, location and official updates of Bappa.</p>
@@ -116,7 +116,6 @@
         </div>
         <div>
           <p class="lead" data-i18n="introLead">विघ्नहर्त्याच्या चरणी भक्ती, उत्सवात एकता आणि प्रत्येक वर्षी नव्या आठवणी.</p>
-          <p class="muted" data-i18n="introText">Everything important is presented in one calm, easy-to-use space — with the yearly details controlled from one simple configuration file.</p>
         </div>
       </div>
 
@@ -125,14 +124,16 @@
           <div class="event-top"><span class="event-index">01</span><span class="event-type" data-i18n="aagmanLabel">AAGMAN / आगमन</span></div>
           <div class="event-date" id="aagmanDate">29 August 2026</div>
           <h3 id="aagmanTitle">बाप्पाचे आगमन</h3>
-          <p id="aagmanTime">10:00 AM</p>
+          <p id="aagmanTime">05:00 PM</p>
+          <p id="aagmanLocation">Location: Bhayander Fatak</p>
           <button class="calendar-btn" data-cal="aagman">＋ <span data-i18n="calendar">Add to Calendar</span></button>
         </article>
         <article class="event-card" data-event="visarjan">
           <div class="event-top"><span class="event-index">02</span><span class="event-type" data-i18n="visarjanLabel">VISARJAN / विसर्जन</span></div>
-          <div class="event-date" id="visarjanDate">7 September 2026</div>
+          <div class="event-date" id="visarjanDate"> 25 September 2026</div>
           <h3 id="visarjanTitle">बाप्पाचे विसर्जन</h3>
           <p id="visarjanTime">6:00 PM</p>
+          <p id="visarjanLocation">Location: Mandap</p>
           <button class="calendar-btn" data-cal="visarjan">＋ <span data-i18n="calendar">Add to Calendar</span></button>
         </article>
       </div>
@@ -148,7 +149,7 @@
       <div class="section-kicker">02 / <span data-i18n="memoriesSection">MEMORIES</span></div>
       <div class="section-title-row">
         <h2><span data-i18n="memoryTitle1">क्षण</span><br><em data-i18n="memoryTitle2">अविस्मरणीय.</em></h2>
-        <p class="muted" data-i18n="memoryText">A visual archive of Bappa. Add future-year photos through config/festival.js.</p>
+        
       </div>
       <div id="galleryGrid" class="gallery-grid"></div>
     </section>
@@ -157,14 +158,16 @@
       <div class="section-kicker">03 / <span data-i18n="visitSection">VISIT BAPPA</span></div>
       <div class="section-title-row">
         <h2><span data-i18n="visitTitle1">भेटूया</span><br><em data-i18n="visitTitle2">बाप्पाला.</em></h2>
-        <div><p class="muted" data-i18n="mapText">Free interactive mapping powered by Leaflet and OpenStreetMap. Change the coordinates in the yearly configuration whenever the venue changes.</p><a id="mapsLinkTop" class="text-link" href="#" target="_blank" rel="noopener"><span data-i18n="openMaps">Open in Google Maps</span> ↗</a></div>
+        <div class="map-link-group">
+          <a class="text-link maps-link" href="https://www.google.com/maps/place/Mira+Bhayander+Cha+Vighneshwar/" target="_blank" rel="noopener"><span data-i18n="openMaps">Open in Google Maps</span><span aria-hidden="true">↗</span></a>
+        </div>
       </div>
       <div class="map-shell">
         <div id="freeMap"></div>
         <div class="map-card">
           <span class="map-pin">ॐ</span>
           <div><small data-i18n="mapLabel">VIGHNESHWAR</small><strong id="mapName">Mira-Bhayander Cha Vighneshwar</strong><p id="mapAddress">Loading…</p></div>
-          <a id="mapsLink" href="#" target="_blank" rel="noopener" aria-label="Open location">↗</a>
+          <a class="maps-link" href="https://www.google.com/maps/place/Mira+Bhayander+Cha+Vighneshwar/" target="_blank" rel="noopener" aria-label="Open location">↗</a>
         </div>
       </div>
     </section>
