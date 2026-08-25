@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mirabhayanderchavighneshwar.cc.cd/sitemap.xml
