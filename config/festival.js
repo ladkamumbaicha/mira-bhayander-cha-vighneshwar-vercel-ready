@@ -17,10 +17,10 @@ export const FESTIVAL = {
 
   location: {
     name: "Mira-Bhayander Cha Vighneshwar",
-    address: "Narmada Complex, Bhayandar East, Mira Bhayandar, Maharashtra 401105, India",
+    address: "No. 1, Cabin Rd, near Sai Ratnam and Narmada Society, Bhayandar, Kharegaon, Bhayandar East, Mira Bhayandar, Maharashtra 401105, India",
     lat: 19.306504444152974,
     lng: 72.85346993741703,
-    mapsUrl: "https://www.google.com/maps/place/Mira+Bhayander+Cha+Vighneshwar/"
+    mapsUrl: "https://maps.app.goo.gl/kAx8yT1s5Jh3cLiG9"
   },
 
   instagram: "https://www.instagram.com/mira_bhayander_cha_vighneshwar/",
