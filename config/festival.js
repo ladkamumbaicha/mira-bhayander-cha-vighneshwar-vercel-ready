@@ -30,6 +30,8 @@ export const FESTIVAL = {
   gallery: [
     "./gallery/2026/41116.jpg",
     "./gallery/2026/41117.jpg",
-    "./gallery/2026/38333.jpg"
+    "./gallery/2026/38333.jpg",
+    "./gallery/2026/.AAGMANMIRABHAYANDARCHAVIGHNAHARTAfinal@final.jpg",
+    
   ]
 };
